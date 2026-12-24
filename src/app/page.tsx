@@ -3,7 +3,6 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { MessengerIcon } from "@/components/icons";
 import { InterestForm } from "@/components/InterestForm";
 import ProgramLogo from "@/components/ProgramLogo";
-import Appointments from "@/components/Appointments";
 import { site, programs } from "@/lib/site";
 
 export default function Home() {
@@ -23,19 +22,15 @@ export default function Home() {
 function Hero() {
   return (
     <section className="bg-hero">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 lg:grid-cols-[1.1fr_0.9fr] lg:py-28">
-        <div>
-          <h1 className="font-myanmar font-bold leading-[1.6] tracking-tight text-gold-500">
-            <span className="block text-2xl sm:text-4xl lg:text-5xl">
-              ထူးထူးခြားခြားနဲ့
-            </span>
-            <span className="mt-6 block text-4xl sm:text-6xl lg:text-7xl">
-              သက်သက်သာသာ
-            </span>
-          </h1>
-        </div>
-
-        <Appointments />
+      <div className="mx-auto max-w-6xl px-5 py-20 text-center lg:py-28">
+        <h1 className="font-myanmar font-bold leading-[1.6] tracking-tight text-gold-500">
+          <span className="block text-2xl sm:text-4xl lg:text-5xl">
+            ထူးထူးခြားခြားနဲ့
+          </span>
+          <span className="mt-6 block text-4xl sm:text-6xl lg:text-7xl">
+            သက်သက်သာသာ
+          </span>
+        </h1>
       </div>
     </section>
   );

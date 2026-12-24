@@ -62,49 +62,6 @@ export const programs = [
   },
 ];
 
-// Seniors available for 1-on-1 consultation. Each `bookingUrl` opens the
-// person's real scheduling page (Google Calendar / Cal.com / Calendly), where
-// the actual available times are shown.
-export type Senior = {
-  id: string;
-  name: string;
-  role: string;
-  provider: string;
-  bookingUrl: string;
-  blurb: string;
-};
-
-export const seniors: Senior[] = [
-  {
-    id: "aung-khant-paing",
-    name: "Aung Khant Paing",
-    role: "15-min free consultation",
-    provider: "Google Calendar",
-    bookingUrl: "https://calendar.app.google/Mkr6B9D9L4zN8sSe9",
-    blurb:
-      "တက္ကသိုလ်ဝင်ခွင့်လျှောက်ပုံ၊ AP courses နဲ့ Stanford သို့ Transfer လုပ်ခဲ့ပုံတွေကို တိုင်ပင်ပေးနိုင်ပါတယ်။",
-  },
-  {
-    id: "kaung-pyae-htet",
-    name: "Kaung Pyae Htet",
-    role: "15-min free consultation",
-    provider: "Cal.com",
-    bookingUrl:
-      "https://cal.com/kaungpyaehtet/durianacademy-s-kaung-pyae-htet-appointment",
-    blurb:
-      "IGCSE/A-Level၊ Hackathon/Tech Experience နဲ့ NUS ရဲ့ ASEAN Scholarship လျှောက်ခဲ့ပုံတွေကို လမ်းပြပေးနိုင်ပါတယ်။",
-  },
-  {
-    id: "min-kyal-sin-thant",
-    name: "Min Kyal Sin Thant",
-    role: "15-min free consultation",
-    provider: "Calendly",
-    bookingUrl: "https://calendly.com/mksthant-durianacademy/15min",
-    blurb:
-      "မြန်မာ ၁၂ တန်းသင်ရိုးနဲ့ NUS (စင်္ကာပူ) ရဲ့ ASEAN Scholarship လျှောက်ခဲ့တဲ့ နည်းနာတွေကို တိုင်ပင်ပေးနိုင်ပါတယ်။",
-  },
-];
-
 // Quick, scannable facts shown in the hero card. Edit these to match reality.
 export const highlights = [
   { icon: "spark", label: "Next intake", value: "Enrolling now" },
