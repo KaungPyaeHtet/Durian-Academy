@@ -19,9 +19,11 @@ export const site = {
 // `logo` points to an official curriculum logo in /public/logos. Drop the real
 // files there using these exact names; until then the card falls back to the
 // numbered badge automatically.
+// `live: false` programs show as an anonymous "Coming soon" card.
 export const programs = [
   {
     code: "AP",
+    live: true,
     name: "Advanced Placement",
     logo: "/logos/ap.svg",
     blurb:
@@ -30,6 +32,7 @@ export const programs = [
   },
   {
     code: "SAT",
+    live: true,
     name: "SAT",
     logo: "/logos/sat.svg",
     blurb:
@@ -38,6 +41,7 @@ export const programs = [
   },
   {
     code: "IGCSE",
+    live: false,
     name: "IGCSE",
     logo: "/logos/igcse.svg",
     blurb:
@@ -46,6 +50,7 @@ export const programs = [
   },
   {
     code: "A-Level",
+    live: false,
     name: "A-Levels",
     logo: "/logos/a-level.svg",
     blurb:
@@ -54,6 +59,7 @@ export const programs = [
   },
   {
     code: "G12",
+    live: false,
     name: "Myanmar G12",
     logo: "/logos/g12.svg",
     blurb:

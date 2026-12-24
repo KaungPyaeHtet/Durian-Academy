@@ -76,7 +76,7 @@ const orgJsonLd = {
   url: SITE_URL,
   slogan: "Make it BOLD.",
   description:
-    "Advanced Placement (AP) preparation and study-abroad / scholarship guidance for Myanmar students.",
+    "Advanced Placement (AP) and SAT preparation and study-abroad / scholarship guidance for Myanmar students.",
   areaServed: "MM",
   address: {
     "@type": "PostalAddress",
@@ -99,6 +99,14 @@ const orgJsonLd = {
           name: "Durian Academy",
         },
       },
+      {
+        "@type": "Course",
+        name: "SAT",
+        provider: {
+          "@type": "EducationalOrganization",
+          name: "Durian Academy",
+        },
+      },
     ],
   },
 };
@@ -113,12 +121,15 @@ export const metadata: Metadata = {
   description:
     "Durian Academy supports Myanmar students with quality teachers, classes and products for students and teachers, plus guidance to study at top universities abroad.",
   keywords: [
-    // AP-focused for launch
+    // Live programs: AP and SAT
     "AP tutoring Myanmar",
     "Advanced Placement Myanmar",
     "AP prep Yangon",
     "College Board AP",
     "AP Calculus Myanmar",
+    "SAT tutoring Myanmar",
+    "SAT prep Yangon",
+    "Digital SAT Myanmar",
     // Study abroad / scholarships
     "study abroad Myanmar",
     "university admission Myanmar",

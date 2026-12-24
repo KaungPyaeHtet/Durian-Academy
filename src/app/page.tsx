@@ -68,10 +68,10 @@ function Programs() {
       />
       <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {programs.map((p, i) => {
-          // Only AP is live. For the rest we render a self-contained "coming
+          // Only live programs show details. For the rest we render a self-contained "coming
           // soon" card and deliberately DO NOT output the name/blurb/tags into
           // the HTML, so the unreleased details can't be inspected yet.
-          if (p.code !== "AP") {
+          if (!p.live) {
             return (
               <article
                 key={p.code}
